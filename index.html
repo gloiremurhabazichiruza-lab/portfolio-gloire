@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gloire Chiruza Murhabazi | Portfolio Marketing 360° &amp; Étude de Cas AMI BIOFOOD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            forest: { DEFAULT: '#1B4332', light: '#2D6A4F', soft: '#F0F7F4' },
+            amberbrand: { DEFAULT: '#B45309', light: '#D97706', soft: '#FEF3C7' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- NAVIGATION FIXE -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-lg bg-forest text-white font-extrabold flex items-center justify-center text-sm">GM</span>
+        <div>
+          <span class="font-bold text-slate-900 block leading-none text-sm sm:text-base">Gloire Chiruza Murhabazi</span>
+          <span class="text-xs text-forest font-medium">Directeur Gérant &amp; Stratège Marketing 360°</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#contexte" class="hover:text-forest transition">Contexte</a>
+        <a href="#strategie" class="hover:text-forest transition">Audit &amp; Marque</a>
+        <a href="#planification" class="hover:text-forest transition">Plan &amp; Kanban</a>
+        <a href="#campagne" class="hover:text-forest transition">Lancement 360°</a>
+        <a href="#performance" class="hover:text-forest transition">ROI &amp; Bilan</a>
+      </nav>
+      <a href="assets/docs/CV_Gloire_Chiruza_Murhabazi.pdf" download="CV_Gloire_Chiruza_Murhabazi.pdf" target="_blank"
+         class="bg-forest hover:bg-forest-light text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-lg transition shadow-sm">
+        Télécharger mon CV
+      </a>
+    </div>
+  </header>
+
+  <!-- PAGE D'ACCUEIL (HERO AVEC PHOTO & BOUTON TÉLÉCHARGEMENT CV) -->
+  <section id="top" class="bg-gradient-to-br from-forest via-forest-light to-emerald-900 text-white py-14 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+
+      <!-- Texte principal d'accueil -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-3.5 py-1.5 text-xs font-semibold text-amber-200">
+          <span>Goma, RDC • Gestion Marketing 360° (OIF / D-CLIC)</span>
+        </div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+          Gloire Chiruza Murhabazi — <span class="text-amber-300">Direction Commerciale &amp; Marketing 360°</span>
+        </h1>
+        <p class="text-emerald-100 text-base sm:text-lg leading-relaxed">
+          Directeur Gérant d'<strong>AMI BIOFOOD</strong> et superviseur commercial B2B/B2C à Goma. J'accompagne la structuration de l'offre, la transformation digitale (WhatsApp Business, campagnes multicanales) et la performance financière sur le terrain.
+        </p>
+
+        <!-- Boutons d'action principaux dont le téléchargement du CV -->
+        <div class="flex flex-wrap gap-3.5 pt-2">
+          <a href="assets/docs/CV_Gloire_Chiruza_Murhabazi.pdf" download="CV_Gloire_Chiruza_Murhabazi.pdf" target="_blank"
+             class="inline-flex items-center gap-2 bg-amberbrand hover:bg-amberbrand-light text-white font-bold px-6 py-3.5 rounded-xl shadow-lg transition">
+            <span>Télécharger mon CV (PDF)</span>
+          </a>
+          <a href="#contexte"
+             class="inline-flex items-center gap-2 bg-white text-forest hover:bg-emerald-50 font-bold px-6 py-3.5 rounded-xl shadow transition">
+            <span>Étude de cas AMI BIOFOOD</span>
+          </a>
+          <a href="https://wa.me/243810497738" target="_blank"
+             class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-5 py-3.5 rounded-xl transition">
+            <span>WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Carte Photo + Indicateurs Clés -->
+      <div class="lg:col-span-5 bg-white text-slate-900 rounded-2xl p-6 shadow-2xl border border-emerald-800/20">
+        <div class="flex items-center gap-4 border-b border-slate-100 pb-4 mb-5">
+          <img src="assets/gloire-photo.jpg" alt="Gloire Chiruza Murhabazi"
+               class="w-20 h-20 rounded-2xl object-cover object-top border-2 border-forest shrink-0 shadow-sm" />
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amberbrand">Profil Professionnel</span>
+            <h2 class="text-lg font-extrabold text-slate-900 leading-snug">Gloire Chiruza Murhabazi</h2>
+            <p class="text-xs text-slate-600 mt-0.5">Directeur Gérant • AMI BIOFOOD &amp; KBM</p>
+            <p class="text-xs text-forest font-semibold mt-0.5">Goma, Nord-Kivu (RDC)</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3.5">
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+            <p class="text-xs text-slate-500 font-medium">Capacité AMI BIOFOOD</p>
+            <p class="text-xl font-extrabold text-forest mt-0.5">400 kg/j</p>
+            <p class="text-[11px] text-slate-500 mt-0.5">Marge brute : 46,7 %</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-amberbrand-soft/60 border border-amber-200">
+            <p class="text-xs text-amber-900 font-medium">ROI Campagne (12 sem.)</p>
+            <p class="text-xl font-extrabold text-amberbrand mt-0.5">+150,5 %</p>
+            <p class="text-[11px] text-amber-800 mt-0.5">9 930 sachets écoulés</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>
